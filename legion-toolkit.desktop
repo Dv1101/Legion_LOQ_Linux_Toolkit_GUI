@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Legion Linux Toolkit
+GenericName=Power Management Dashboard
+Comment=Power profiles, fan control, RGB keyboard, battery management for Lenovo Legion laptops
+Exec=python3 /home/anonymous/Legion_LOQ_Linux_Toolkit_GUI/legion_toolkit.py
+Icon=computer-laptop
+Terminal=false
+Categories=System;HardwareSettings;
+Keywords=legion;lenovo;power;fan;rgb;battery;laptop;
+StartupNotify=true
+StartupWMClass=legion-toolkit
